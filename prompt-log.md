@@ -187,6 +187,21 @@ The AI drafted, researched, structured and built. These calls were mine:
 - **Challenging whether Encore should exist** after learning eBay owns Depop, which produced the positioning map.
 - **The hidden-asset insight** from my own experience: I didn’t know eBay authenticates luxury.
 
+---
+
+## Part 4. What the AI got wrong, and how I iterated
+
+- **Missed recent facts.** It treated Depop as a competitor until a web search showed eBay acquired Depop in July 2026. I rebuilt the strategy as a three-brand portfolio.
+- **Drifted from the brief.** The deck turned into a startup pitch for Encore. I asked what the brief actually asks and recentered the story on eBay.
+- **Overstated novelty.** Photo-to-listing already exists at eBay (magical listing). I moved the innovation to marketplace routing and days-to-sell pricing.
+- **Polish over legibility.** Thin display type and pale gold were hard to read, and the PowerPoint export swapped the title font to Arial. I pushed back twice before it was fixed.
+- **Logic bugs.** The prototype labeled the AI’s own recommended price as “above typical,” and a script stripped dollar amounts from slides. I caught both by testing.
+- **Research design.** It helped me notice I had interviewed people who don’t buy secondhand, so I split the sample into resale and non-resale shoppers.
+
+## Reflection
+
+AI prototyping took me from an idea to a working three-page app in hours and let me iterate after every interview. It fell short on judgment and fresh facts: it didn’t know recent news and optimized polish over the brief until I pushed back. It worked best as a fast builder, with the strategic calls kept for me.
+
 ## Sources used in the deck
 
 - ThredUp, 2026 Resale Report (US secondhand apparel market size and growth; share of incremental spend from new shoppers)
